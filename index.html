@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Management System</h1>
+        <p>Manage Student Information Easily</p>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <div class="card">
+            <h3>Total Students</h3>
+            <h2 id="totalStudents">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Branches</h3>
+            <h2 id="totalBranches">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Academic Year</h3>
+            <h2>2026-27</h2>
+        </div>
+
+    </section>
+
+    <main class="container">
+
+        <!-- Student Form -->
+        <section class="form-section">
+
+            <h2 id="formTitle">Add Student Details</h2>
+
+            <form id="studentForm">
+
+                <input type="text" id="studentId"
+                placeholder="Student ID" required>
+
+                <input type="text" id="name"
+                placeholder="Student Name" required>
+
+                <input type="text" id="roll"
+                placeholder="Roll Number" required>
+
+                <input type="text" id="branch"
+                placeholder="Branch (CSE, ECE, EEE)" required>
+
+                <input type="text" id="year"
+                placeholder="Academic Year" required>
+
+                <input type="email" id="email"
+                placeholder="Email Address" required>
+
+                <input type="tel" id="phone"
+                placeholder="Phone Number" required>
+
+                <input type="text" id="address"
+                placeholder="Address" required>
+
+                <button type="submit" id="submitBtn">
+                    Add Student
+                </button>
+
+                <button type="button" id="cancelEdit"
+                hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Search -->
+        <section class="records-section">
+
+            <h2>Student Records</h2>
+
+            <div class="filters">
+
+                <input type="text" id="search"
+                placeholder="Search students...">
+
+                <select id="branchFilter">
+                    <option value="">All Branches</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                    <option value="MECH">MECH</option>
+                    <option value="CIVIL">CIVIL</option>
+                </select>
+
+            </div>
+
+            <!-- Table -->
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Name</th>
+                            <th>Roll Number</th>
+                            <th>Branch</th>
+                            <th>Year</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Address</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentList">
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p id="emptyMessage">
+                No student records available.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Student Management System | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
